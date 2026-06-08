@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZeroOne Store | متجر البرمجيات وبوتات الأتمتة الاحترافية</title>
+    <!-- Meta Descriptions for SEO -->
+    <meta name="description" content="متجر ZeroOne Store يوفر أحدث الأنظمة البرمجية كإدارة المصاريف والسوبرماركت والنوادي الرياضية وبوتات الديسكورد والتليجرام الاحترافية بجودة عالية ودعم فني مستمر.">
+    <meta name="keywords" content="برمجة, برامج محاسبة, إدارة سوبر ماركت, إدارة جيم, بوتات ديسكورد, بوتات تليجرام, متجر برمجيات, ZeroOne Store, برمجيات جاهزة">
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://zeroonestore.com/">
+    <meta property="og:title" content="ZeroOne Store | متجر البرمجيات وبوتات الأتمتة">
+    <meta property="og:description" content="أنظمة برمجية جاهزة وبوتات ذكية مخصصة لإدارة أعمالك — سوبرماركت، جيم، مصاريف، ديسكورد وتليجرام.">
+    <meta property="og:image" content="logo.png">
+    <meta property="og:locale" content="ar_AR">
+    <meta property="og:site_name" content="ZeroOne Store">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ZeroOne Store | متجر البرمجيات">
+    <meta name="twitter:description" content="أنظمة برمجية جاهزة وبوتات ذكية مخصصة لإدارة أعمالك.">
+    <meta name="twitter:image" content="logo.png">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo.png">
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#8a2be2">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="ZeroOne Store">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loading-inner">
+            <div class="loading-logo">
+                <img src="logo.png" alt="ZeroOne Store" class="loading-logo-img">
+            </div>
+            <div class="loading-brand">ZEROONESTORE</div>
+            <div class="loading-bar-wrapper">
+                <div class="loading-bar"></div>
+            </div>
+            <div class="loading-text">جاري التحميل...</div>
+        </div>
+    </div>
+
+    <!-- Background Effects & Canvas Particles -->
+    <canvas id="particle-canvas"></canvas>
+    <div class="bg-grid"></div>
+    <div class="bg-pattern"></div>
+
+    <!-- Header Section -->
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo-area">
+                <img src="logo.png" alt="ZeroOne Store Logo" class="logo-img">
+                <span class="logo-text">ZEROONESTORE</span>
+            </a>
+            
+            <button class="menu-toggle" id="menuToggle" aria-label="القائمة">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#" class="active">الرئيسية</a></li>
+                <li><a href="#features">مميزاتنا</a></li>
+                <li><a href="#showcase">كتالوج البرمجيات والبوتات</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+
+            <div class="header-actions">
+                <!-- Theme Toggle Button -->
+                <button id="themeToggle" class="theme-toggle-btn" title="تبديل المظهر">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <a href="https://www.instagram.com/0_1store_/" target="_blank" class="nav-btn">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    تواصل معنا
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-wrapper">
+            <div class="hero-content">
+                <div class="badge">
+                    <i class="fa-solid fa-bolt"></i>
+                    <span>متجر الحلول البرمجية وبوتات الأتمتة الذكية</span>
+                </div>
+                <h1 class="hero-title">
+                    بوابتك لأحدث <br><span>الأنظمة والبوتات</span> البرمجية
+                </h1>
+                <p class="hero-description">
+                    نوفر لك أمثلة لأنظمة برمجية جاهزة لإدارة أعمالك (مصاريف، سوبرماركت، جيم) بالإضافة إلى بوتات ديسكورد وتليجرام مخصصة لزيادة إنتاجيتك وتسهيل عملك.
+                </p>
+                <div class="hero-actions">
+                    <a href="#showcase" class="btn-primary">
+                        <i class="fa-solid fa-cubes"></i>
+                        استكشف نماذج أعمالنا
+                    </a>
+                    <a href="https://www.instagram.com/0_1store_/" target="_blank" class="btn-secondary">
+                        <i class="fa-solid fa-comments"></i>
+                        طلب تطوير مخصص
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="hero-image-glow"></div>
+                <img src="design_bg.png" alt="ZeroOne Design Background" class="hero-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">لماذا تختارنا؟</span>
+                <h2 class="section-title">مميزات برمجياتنا</h2>
+                <p class="section-subtitle">نحرص دائماً على تقديم حلول برمجية مرنة وعالية الكفاءة مع دعم فني مستمر لضمان نجاح أعمالك.</p>
+            </div>
+            
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-gem"></i>
+                    </div>
+                    <h3 class="feature-card-title">أنظمة برمجية جاهزة</h3>
+                    <p class="feature-card-description">
+                        برامج متكاملة وسهلة الاستخدام مبنية بأحدث التقنيات ومصممة خصيصاً لتلبية احتياجات عملك الفورية وتسهيل الإدارة.
+                    </p>
+                </div>
+                
+                <!-- Feature 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+                    <h3 class="feature-card-title">دعم فني وتركيب</h3>
+                    <p class="feature-card-description">
+                        نلتزم بتركيب البرمجيات وتجهيزها على خوادمك مع تقديم دعم فني مستمر وتحديثات دورية لضمان استقرار النظام.
+                    </p>
+                </div>
+                
+                <!-- Feature 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-tags"></i>
+                    </div>
+                    <h3 class="feature-card-title">تعديل وتخصيص بالطلب</h3>
+                    <p class="feature-card-description">
+                        يمكننا تعديل أي نظام وإضافة ميزات مخصصة تماماً حسب طبيعة عملك ونوع نشاطك التجاري.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Showcase Section -->
+    <section class="showcase" id="showcase">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">كتالوج البرمجيات</span>
+                <h2 class="section-title">أمثلة على الأنظمة التي يمكننا تنفيذها</h2>
+                <p class="section-subtitle">نماذج للأنظمة الجاهزة وبوتات الخدمة التفاعلية التي نقوم بتصميمها وتخصيصها بالطلب حسب احتياج عملك.</p>
+            </div>
+
+            <!-- Search and Filter Controls -->
+            <div class="showcase-controls">
+                <div class="search-box-wrapper">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" id="toolSearch" placeholder="ابحث عن برنامج، نظام، أو بوت...">
+                </div>
+                <div class="filter-tabs">
+                    <button class="filter-tab active" data-filter="all">الكل</button>
+                    <button class="filter-tab" data-filter="sales">أنظمة مبيعات ومحاسبة</button>
+                    <button class="filter-tab" data-filter="management">أنظمة إدارة واشتراكات</button>
+                    <button class="filter-tab" data-filter="bots">بوتات وتكامل</button>
+                </div>
+            </div>
+
+            <!-- Featured Script: Supermarket & POS System -->
+            <div class="featured-script-card script-card-item" data-category="sales" data-name="نظام إدارة السوبرماركت ونقاط البيع supermarket pos system">
+                <div class="featured-script-img-area">
+                    <span class="featured-script-overlay-badge">🔥 الأكثر طلباً</span>
+                    <div class="featured-script-icon-glow">
+                        <i class="fa-solid fa-shop fa-5x" style="color: #00f2fe; filter: drop-shadow(0 0 15px rgba(0, 242, 254, 0.6));"></i>
+                    </div>
+                </div>
+                <div class="featured-script-content">
+                    <h3 class="featured-script-title">نظام إدارة السوبرماركت ونقاط البيع | Supermarket & POS</h3>
+                    <p class="featured-script-desc">
+                        حل متكامل لإدارة المحلات التجارية والسوبرماركت ونقاط البيع بشكل ذكي ومبسط، يغطي المبيعات، المخازن، الفواتير، وطباعة الإيصالات مع دعم كامل للباركود.
+                    </p>
+                    <ul class="featured-script-details">
+                        <li>نظام كاشير سريع لإصدار الفواتير النقدية والآجلة وطباعة الإيصالات.</li>
+                        <li>إدارة المخزون والمنتجات وتنبيهات تلقائية بقرب نفاد الكميات أو تواريخ الانتهاء.</li>
+                        <li>تقارير مالية تفصيلية للأرباح والمبيعات والمصروفات اليومية والشهرية.</li>
+                    </ul>
+                    <div class="hero-actions" style="margin-top: 16px;">
+                        <a href="https://www.instagram.com/0_1store_/" target="_blank" class="btn-primary">
+                            <i class="fa-brands fa-instagram"></i>
+                            تواصل للطلب والاستفسار
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scripts Catalog Grid -->
+            <div class="scripts-grid" id="scriptsGrid">
+                <!-- Product 1 -->
+                <div class="script-card script-card-item reveal-card" data-category="sales" data-name="برنامج إدارة المصاريف والحسابات expenses tracker">
+                    <div class="script-card-img-placeholder">
+                        <div class="script-card-icon-wrapper sales-icon">
+                            <i class="fa-solid fa-wallet"></i>
+                        </div>
+                        <span class="script-card-badge">مبيعات ومحاسبة</span>
+                    </div>
+                    <div class="script-card-content">
+                        <h4 class="script-card-title">برنامج إدارة المصاريف والحسابات</h4>
+                        <p class="script-card-desc">تطبيق مالي متكامل لتسجيل وإدارة المصاريف اليومية، الأرباح، وتحديد الميزانيات مع رسوم بيانية توضيحية لسهولة التحليل المالي للأفراد والشركات.</p>
+                        <div class="script-card-footer">
+                            <span class="script-price" style="font-size: 14px; color: var(--text-muted);"><i class="fa-solid fa-circle-check" style="color: var(--secondary-color); margin-left: 6px;"></i>تقارير ذكية</span>
+                            <a href="https://www.instagram.com/0_1store_/" target="_blank" class="script-btn">اطلب الآن</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="script-card script-card-item reveal-card" data-category="management" data-name="نظام إدارة الجيم والاشتراكات gym fitness management system">
+                    <div class="script-card-img-placeholder">
+                        <div class="script-card-icon-wrapper management-icon">
+                            <i class="fa-solid fa-dumbbell"></i>
+                        </div>
+                        <span class="script-card-badge">إدارة واشتراكات</span>
+                    </div>
+                    <div class="script-card-content">
+                        <h4 class="script-card-title">نظام إدارة الجيم والاشتراكات الرياضية</h4>
+                        <p class="script-card-desc">نظام لإدارة الصالات الرياضية والنوادي وتتبع اشتراكات المتدربين، المدفوعات، التنبيهات بقرب انتهاء الاشتراك، وإحصائيات الحضور اليومي.</p>
+                        <div class="script-card-footer">
+                            <span class="script-price" style="font-size: 14px; color: var(--text-muted);"><i class="fa-solid fa-circle-check" style="color: var(--secondary-color); margin-left: 6px;"></i>تنبيهات تلقائية</span>
+                            <a href="https://www.instagram.com/0_1store_/" target="_blank" class="script-btn">اطلب الآن</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="script-card script-card-item reveal-card" data-category="bots" data-name="بوت ديسكورد مخصص حسب الطلب custom discord bot">
+                    <div class="script-card-img-placeholder">
+                        <div class="script-card-icon-wrapper bots-icon">
+                            <i class="fa-brands fa-discord"></i>
+                        </div>
+                        <span class="script-card-badge">بوتات وتكامل</span>
+                    </div>
+                    <div class="script-card-content">
+                        <h4 class="script-card-title">بوت ديسكورد مخصص (حسب الطلب)</h4>
+                        <p class="script-card-desc">تصميم وبرمجة بوتات ديسكورد مخصصة بالكامل لتلبية احتياجات سيرفرك الخاصة (نظام دعم فني، حماية متقدمة، أتمتة إدارية، ألعاب تفاعلية ونظم مستويات).</p>
+                        <div class="script-card-footer">
+                            <span class="script-price" style="font-size: 14px; color: var(--text-muted);"><i class="fa-solid fa-circle-check" style="color: var(--secondary-color); margin-left: 6px;"></i>برمجة خاصة بالكامل</span>
+                            <a href="https://www.instagram.com/0_1store_/" target="_blank" class="script-btn">اطلب الآن</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="script-card script-card-item reveal-card" data-category="bots" data-name="بوت تليجرام مخصص حسب الطلب custom telegram bot">
+                    <div class="script-card-img-placeholder">
+                        <div class="script-card-icon-wrapper bots-icon">
+                            <i class="fa-brands fa-telegram"></i>
+                        </div>
+                        <span class="script-card-badge">بوتات وتكامل</span>
+                    </div>
+                    <div class="script-card-content">
+                        <h4 class="script-card-title">بوت تليجرام مخصص (حسب الطلب)</h4>
+                        <p class="script-card-desc">برمجة بوتات تليجرام ذكية ومخصصة بالكامل للأتمتة، الردود الفورية على العملاء، تقديم خدمات مبرمجة بربطها بقواعد بياناتك، وتنفيذ الأوامر.</p>
+                        <div class="script-card-footer">
+                            <span class="script-price" style="font-size: 14px; color: var(--text-muted);"><i class="fa-solid fa-circle-check" style="color: var(--secondary-color); margin-left: 6px;"></i>أتمتة وحلول ذكية</span>
+                            <a href="https://www.instagram.com/0_1store_/" target="_blank" class="script-btn">اطلب الآن</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 - Restaurant -->
+                <div class="script-card script-card-item reveal-card" data-category="management" data-name="نظام إدارة المطعم والكافيه restaurant cafe management system">
+                    <div class="script-card-img-placeholder">
+                        <div class="script-card-icon-wrapper management-icon">
+                            <i class="fa-solid fa-utensils"></i>
+                        </div>
+                        <span class="script-card-badge new-badge">🆕 جديد · إدارة واشتراكات</span>
+                    </div>
+                    <div class="script-card-content">
+                        <h4 class="script-card-title">نظام إدارة المطعم والكافيه</h4>
+                        <p class="script-card-desc">نظام متكامل لإدارة الطلبات، الطاولات، قائمة الطعام، المطبخ، والكاشير — مع تقارير يومية للمبيعات والأرباح وإدارة الموظفين.</p>
+                        <div class="script-card-footer">
+                            <span class="script-price" style="font-size: 14px; color: var(--text-muted);"><i class="fa-solid fa-circle-check" style="color: var(--secondary-color); margin-left: 6px;"></i>إدارة طلبات لحظية</span>
+                            <a href="https://www.instagram.com/0_1store_/" target="_blank" class="script-btn">اطلب الآن</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 - Appointments -->
+                <div class="script-card script-card-item reveal-card" data-category="management" data-name="نظام حجز المواعيد appointments booking system">
+                    <div class="script-card-img-placeholder">
+                        <div class="script-card-icon-wrapper sales-icon">
+                            <i class="fa-solid fa-calendar-check"></i>
+                        </div>
+                        <span class="script-card-badge new-badge">🆕 جديد · إدارة واشتراكات</span>
+                    </div>
+                    <div class="script-card-content">
+                        <h4 class="script-card-title">نظام حجز المواعيد الذكي</h4>
+                        <p class="script-card-desc">نظام احترافي لإدارة وجدولة المواعيد مع تنبيهات تلقائية للعملاء، تتبع الحضور، وإحصائيات الحجوزات — مناسب للعيادات والصالونات والخدمات.</p>
+                        <div class="script-card-footer">
+                            <span class="script-price" style="font-size: 14px; color: var(--text-muted);"><i class="fa-solid fa-circle-check" style="color: var(--secondary-color); margin-left: 6px;"></i>تنبيهات تلقائية</span>
+                            <a href="https://www.instagram.com/0_1store_/" target="_blank" class="script-btn">اطلب الآن</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7 - School -->
+                <div class="script-card script-card-item reveal-card" data-category="management" data-name="نظام إدارة المدرسة والطلاب school management system">
+                    <div class="script-card-img-placeholder">
+                        <div class="script-card-icon-wrapper management-icon">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <span class="script-card-badge new-badge">🆕 جديد · إدارة واشتراكات</span>
+                    </div>
+                    <div class="script-card-content">
+                        <h4 class="script-card-title">نظام إدارة المدرسة والطلاب</h4>
+                        <p class="script-card-desc">نظام شامل لإدارة الطلاب، الحضور والغياب، الدرجات، الرسوم الدراسية، والجداول الزمنية — مع لوحة تحكم للإدارة والمعلمين وأولياء الأمور.</p>
+                        <div class="script-card-footer">
+                            <span class="script-price" style="font-size: 14px; color: var(--text-muted);"><i class="fa-solid fa-circle-check" style="color: var(--secondary-color); margin-left: 6px;"></i>لوحة متعددة الأدوار</span>
+                            <a href="https://www.instagram.com/0_1store_/" target="_blank" class="script-btn">اطلب الآن</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How We Work Section -->
+    <section class="how-we-work" id="how-we-work">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">سير العمل</span>
+                <h2 class="section-title">كيف نعمل؟</h2>
+                <p class="section-subtitle">من فكرتك إلى تسليم المشروع في 4 خطوات بسيطة وواضحة.</p>
+            </div>
+            <div class="steps-timeline">
+                <div class="step-item">
+                    <div class="step-num">01</div>
+                    <div class="step-connector"></div>
+                    <div class="step-card">
+                        <div class="step-icon"><i class="fa-solid fa-comments"></i></div>
+                        <h3 class="step-title">تواصل وناقش</h3>
+                        <p class="step-desc">راسلنا عبر الانستقرام وناقش معنا فكرتك وتفاصيل المشروع المطلوب.</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-num">02</div>
+                    <div class="step-connector"></div>
+                    <div class="step-card">
+                        <div class="step-icon"><i class="fa-solid fa-file-lines"></i></div>
+                        <h3 class="step-title">اتفاق وتحديد</h3>
+                        <p class="step-desc">نحدد الميزات المطلوبة، التكلفة الإجمالية، والمدة الزمنية للتسليم.</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-num">03</div>
+                    <div class="step-connector"></div>
+                    <div class="step-card">
+                        <div class="step-icon"><i class="fa-solid fa-code"></i></div>
+                        <h3 class="step-title">تطوير وبرمجة</h3>
+                        <p class="step-desc">نبدأ العمل فوراً باستخدام أحدث التقنيات لبناء نظامك المخصص.</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-num">04</div>
+                    <div class="step-connector last"></div>
+                    <div class="step-card">
+                        <div class="step-icon"><i class="fa-solid fa-rocket"></i></div>
+                        <h3 class="step-title">تسليم وتركيب</h3>
+                        <p class="step-desc">نسلمك الكود المصدري كاملاً مع التركيب والدعم الفني المستمر.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section class="tech-stack" id="tech-stack">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">التقنيات المستخدمة</span>
+                <h2 class="section-title">نبني بأفضل التقنيات</h2>
+                <p class="section-subtitle">نعتمد على تقنيات حديثة وموثوقة لضمان جودة واستقرار كل مشروع.</p>
+            </div>
+            <div class="tech-grid">
+                <!-- Python - Featured -->
+                <div class="tech-card tech-featured">
+                    <div class="tech-icon-area python-icon">
+                        <i class="fa-brands fa-python"></i>
+                    </div>
+                    <div class="tech-info">
+                        <span class="tech-name">Python</span>
+                        <span class="tech-badge-main">الأساس الرئيسي ⭐</span>
+                        <p class="tech-desc">لغة البرمجة الأولى لدينا — نستخدمها في بناء الأنظمة، البوتات، الأتمتة، ومعالجة البيانات.</p>
+                    </div>
+                </div>
+                <!-- Other techs -->
+                <div class="tech-card">
+                    <div class="tech-icon-area js-icon"><i class="fa-brands fa-js"></i></div>
+                    <span class="tech-name">JavaScript</span>
+                    <span class="tech-use">واجهات ويب</span>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon-area discord-icon"><i class="fa-brands fa-discord"></i></div>
+                    <span class="tech-name">Discord.py</span>
+                    <span class="tech-use">بوتات ديسكورد</span>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon-area telegram-icon"><i class="fa-brands fa-telegram"></i></div>
+                    <span class="tech-name">Aiogram / PTB</span>
+                    <span class="tech-use">بوتات تليجرام</span>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon-area db-icon"><i class="fa-solid fa-database"></i></div>
+                    <span class="tech-name">SQLite / MySQL</span>
+                    <span class="tech-use">قواعد بيانات</span>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon-area html-icon"><i class="fa-brands fa-html5"></i></div>
+                    <span class="tech-name">HTML / CSS</span>
+                    <span class="tech-use">تصميم واجهات</span>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon-area electron-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <span class="tech-name">Tkinter / CustomTk</span>
+                    <span class="tech-use">تطبيقات سطح المكتب</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">الأسئلة الشائعة</span>
+                <h2 class="section-title">لديك استفسار؟</h2>
+                <p class="section-subtitle">إليك إجابات لأكثر الأسئلة شيوعاً حول كيفية تسليم البرامج وشروط الاستضافة والبرمجة بالطلب.</p>
+            </div>
+
+            <div class="faq-accordion">
+                <!-- FAQ Item 1 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>كيف يتم تسليم البرنامج أو البوت بعد الانتهاء منه؟</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>يتم تسليم الكود المصدري (Source Code) كاملاً ونظيفاً للعميل بصيغة ملفات برمجية قابلة للتشغيل، أو كنسخة تنفيذية تعمل مباشرة أوفلاين (Offline) على جهازك الشخصي دون أي تعقيد.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>هل توفر خدمة استضافة وتشغيل مستمر للبوتات والأنظمة؟</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>لا، أنا لا أعمل بالاستضافة النشطة. يتم تسليم الكود بالكامل، ويمكنك تشغيله أوفلاين على جهازك أو رفعه وتشغيله على أي خادم استضافة (VPS) خاص بك. إذا كنت بحاجة للمساعدة، يمكنني إرشادك وتوجيهك لكيفية حجز وتشغيل الاستضافة بنفسك.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>هل الأنظمة والبرامج المعروضة في الكتالوج هي الوحيدة المتاحة؟</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>لا، البرمجيات المعروضة هي أمثلة ونماذج تدل على كفاءة وجودة ما يمكنني تنفيذه. يمكنك طلب أي فكرة جديدة كلياً أو تعديل أي نظام معروض وإضافة ميزات إضافية مخصصة لتناسب عملك تماماً.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>ما هي طريقة الدفع والاتفاق وبدء العمل؟</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>الاتفاق يتم بالكامل عبر حسابنا الرسمي على الانستقرام. بعد مناقشة فكرة المشروع والميزات المطلوبة، يتم تحديد التكلفة الإجمالية والمدة الزمنية للتسليم، ونبدأ العمل فوراً بعد تأكيد الاتفاق.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-card">
+                <div class="contact-icon-wrapper">
+                    <i class="fa-brands fa-instagram instagram-main-icon"></i>
+                </div>
+                <h2 class="contact-title">تواصل معنا <span>للطلب والاستفسار</span></h2>
+                <p class="contact-text">
+                    يسعدنا خدمتك! جميع الطلبات، الاستفسارات، ومتابعة المشاريع المخصصة تتم بشكل حصري ومباشر عبر حسابنا الرسمي على منصة انستقرام. اضغط على الزر أدناه لمراسلتنا وبدء العمل على مشروعك.
+                </p>
+                <a href="https://www.instagram.com/0_1store_/" target="_blank" class="instagram-btn">
+                    <i class="fa-brands fa-instagram" style="margin-left: 8px;"></i>
+                    راسلنا عبر الانستقرام @0_1store_
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <img src="logo.png" alt="ZeroOne Footer Logo" class="footer-logo-img">
+                <span class="footer-logo-text">ZEROONESTORE</span>
+            </div>
+            <p class="footer-copyright">
+                &copy; 2026 ZEROONESTORE. جميع الحقوق محفوظة. تم التطوير بكل شغف ⚡
+            </p>
+        </div>
+    </footer>
+
+    <!-- Back To Top Button -->
+    <button id="backToTop" class="back-to-top" title="الرجوع للأعلى">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Thank You Popup -->
+    <div id="thankYouOverlay" class="thankyou-overlay">
+        <div class="thankyou-modal">
+            <button class="thankyou-close" id="thankYouClose"><i class="fa-solid fa-xmark"></i></button>
+            <div class="thankyou-icon">🎉</div>
+            <h3 class="thankyou-title">تم نسخ رسالتك بنجاح!</h3>
+            <p class="thankyou-text">سيتم تحويلك الآن لحسابنا على الانستقرام. الصق الرسالة وأرسلها لنبدأ العمل فوراً.</p>
+            <div class="thankyou-steps">
+                <span>📋 الصق الرسالة</span>
+                <i class="fa-solid fa-arrow-left"></i>
+                <span>📤 أرسل للمطور</span>
+                <i class="fa-solid fa-arrow-left"></i>
+                <span>🚀 ابدأ المشروع</span>
+            </div>
+            <button class="thankyou-btn" id="thankYouGoBtn">
+                <i class="fa-brands fa-instagram"></i>
+                انتقل للانستقرام الآن
+            </button>
+        </div>
+    </div>
+
+    <!-- Script File -->
+    <script src="app.js"></script>
+</body>
+</html>
